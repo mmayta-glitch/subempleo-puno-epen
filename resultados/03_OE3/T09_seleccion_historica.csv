@@ -1,0 +1,21 @@
+﻿modelo,fold,AP,parametros
+Dummy,0,0.3997772828507795,{}
+Regresión Logística,0,0.6001948203258337,"{'m__class_weight': None, 'm__C': 0.03}"
+Random Forest,0,0.6112725684630911,"{'m__min_samples_leaf': 3, 'm__max_features': 0.3, 'm__max_depth': 8, 'm__class_weight': 'balanced'}"
+XGBoost,0,0.6109155298858073,"{'m__subsample': 0.9, 'm__n_estimators': 300, 'm__min_child_weight': 1, 'm__max_depth': 3, 'm__learning_rate': 0.05, 'm__colsample_bytree': 0.7}"
+Dummy,1,0.4040488075429839,{}
+Regresión Logística,1,0.6121161793292031,"{'m__class_weight': None, 'm__C': 0.03}"
+Random Forest,1,0.6253859149633931,"{'m__min_samples_leaf': 10, 'm__max_features': 'sqrt', 'm__max_depth': None, 'm__class_weight': 'balanced'}"
+XGBoost,1,0.6289007072404831,"{'m__subsample': 0.9, 'm__n_estimators': 300, 'm__min_child_weight': 1, 'm__max_depth': 3, 'm__learning_rate': 0.05, 'm__colsample_bytree': 0.7}"
+Dummy,2,0.40572289156626506,{}
+Regresión Logística,2,0.6067159631277008,"{'m__class_weight': None, 'm__C': 0.03}"
+Random Forest,2,0.6177894809044795,"{'m__min_samples_leaf': 5, 'm__max_features': 0.3, 'm__max_depth': 8, 'm__class_weight': None}"
+XGBoost,2,0.621820422994648,"{'m__subsample': 0.9, 'm__n_estimators': 300, 'm__min_child_weight': 1, 'm__max_depth': 3, 'm__learning_rate': 0.05, 'm__colsample_bytree': 0.7}"
+Dummy,3,0.3989562191939693,{}
+Regresión Logística,3,0.6131051567242665,"{'m__class_weight': None, 'm__C': 0.03}"
+Random Forest,3,0.6329469831284372,"{'m__min_samples_leaf': 5, 'm__max_features': 0.3, 'm__max_depth': 8, 'm__class_weight': None}"
+XGBoost,3,0.6315465605282511,"{'m__subsample': 0.7, 'm__n_estimators': 150, 'm__min_child_weight': 10, 'm__max_depth': 4, 'm__learning_rate': 0.02, 'm__colsample_bytree': 0.7}"
+Dummy,4,0.386045181584215,{}
+Regresión Logística,4,0.5926441354800569,"{'m__class_weight': None, 'm__C': 0.03}"
+Random Forest,4,0.6181543938493864,"{'m__min_samples_leaf': 3, 'm__max_features': 0.3, 'm__max_depth': 12, 'm__class_weight': 'balanced'}"
+XGBoost,4,0.6195596737248994,"{'m__subsample': 0.9, 'm__n_estimators': 300, 'm__min_child_weight': 1, 'm__max_depth': 3, 'm__learning_rate': 0.05, 'm__colsample_bytree': 0.7}"

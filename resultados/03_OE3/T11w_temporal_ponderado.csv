@@ -1,0 +1,5 @@
+﻿,AP (pond.),ROC-AUC (pond.),Precisión (pond.),Sensibilidad (pond.),F1 (pond.),Exactitud (pond.),Brier (pond.)
+Dummy,0.4364,0.5,0.0,0.0,0.0,0.5636,0.2474
+Regresión Logística,0.632,0.7302,0.5036,0.9595,0.6605,0.5695,0.2096
+Random Forest,0.6526,0.7484,0.5247,0.9445,0.6746,0.6024,0.218
+XGBoost,0.6422,0.7443,0.5292,0.925,0.6732,0.6081,0.2045

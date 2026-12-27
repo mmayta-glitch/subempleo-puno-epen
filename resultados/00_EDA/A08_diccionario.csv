@@ -1,0 +1,21 @@
+﻿,fuente,motivo,tipo,nulos,ND
+EDAD,C208,Ciclo laboral,numérica,0,0
+TAM_HOGAR,C204 por hogar,Composición familiar,numérica,0,0
+MENORES14,C204 y C208 por hogar,Dependencia infantil,numérica,0,0
+TRABAJADORES_EMPRESA,log(1+C317A),Escala del empleo,numérica,140,0
+SEXO,C207,Brechas laborales,categórica,0,0
+AREA,AREA,Mercado territorial,categórica,0,0
+PARENTESCO,C203,Posición familiar,categórica,0,0
+NIVEL_EDUC,C366,Capital humano,categórica,0,0
+CAT_OCUP,C310,Relación laboral,categórica,0,0
+RAMA,"C309_COD, división",Estructura productiva,categórica,0,0
+GRUPO_OCUP,"C308_COD, grupo",Tipo de tarea,categórica,0,0
+SECTOR_EMPLEADOR,C311,Sector institucional,categórica,0,16359
+RUC,C312,Registro tributario,categórica,0,4758
+CONTABILIDAD,C313,Organización contable,categórica,0,6782
+TAM_EMPRESA,C317,Escala empresarial,categórica,0,140
+INFORMALIDAD,INFORMAL_P,Formalización,categórica,0,0
+SEGURO,SEGURO1,Cobertura sanitaria,categórica,0,0
+PENSION,C364_1 a 4,Protección previsional,categórica,0,0
+LIMITACION,C375_1 a 6,Barreras funcionales,categórica,0,0
+LENGUA,C376,Contexto lingüístico,categórica,0,0

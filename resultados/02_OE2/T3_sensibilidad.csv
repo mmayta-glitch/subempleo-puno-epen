@@ -1,0 +1,10 @@
+﻿Escenario,n comparables,Prevalencia ponderada %,Principal en los mismos casos %,Diferencia (puntos),Coincidencia % (sin ponderar)
+Definición principal,29096,47.3,47.3,0.0,100.0
+IMR -20 %,29096,43.69,47.3,-3.61,95.96
+IMR +20 %,29096,51.37,47.3,4.07,95.37
+Horas de la semana pasada,29096,47.45,47.3,0.15,99.65
+RMV en lugar del IMR,29096,49.42,47.3,2.12,97.85
+"Canasta por área (2022, 2023, 2024, 2025)",29096,46.49,47.3,-0.81,97.97
+FNR solo por horas,29096,38.96,47.3,-8.34,95.43
+Conservar horas 99 válidas en rango,29096,47.3,47.3,0.0,100.0
+Excluir jornadas de 99 h,29094,47.31,47.31,0.0,100.0

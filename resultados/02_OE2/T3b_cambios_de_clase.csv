@@ -1,0 +1,9 @@
+﻿Escenario,Pasan a subempleo,Dejan de serlo,Por horas,Por ingresos,Por ambos,Cambian de vía sin cambiar de clase,Sin clase en el escenario
+IMR -20 %,0,1176,0,1176,0,0,0
+IMR +20 %,1348,0,0,1348,0,0,0
+Horas de la semana pasada,60,41,33,68,0,51,0
+RMV en lugar del IMR,627,0,0,627,0,0,0
+"Canasta por área (2022, 2023, 2024, 2025)",389,201,0,590,0,0,0
+FNR solo por horas,0,1329,0,1329,0,0,0
+Conservar horas 99 válidas en rango,0,0,0,0,0,0,0
+Excluir jornadas de 99 h,0,0,0,0,0,0,2

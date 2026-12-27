@@ -1,0 +1,7 @@
+﻿comparación,diferencia AP,IC95_inf,IC95_sup,excluye 0,inf Bonferroni,sup Bonferroni,réplicas
+Regresión Logística − Random Forest,-0.01963,-0.03134,-0.00918,True,-0.03322,-0.00628,1000
+Regresión Logística − XGBoost,-0.00953,-0.02111,0.00023,False,-0.02323,0.00293,1000
+Random Forest − XGBoost,0.01011,0.00154,0.01791,True,-4e-05,0.01962,1000
+Regresión Logística − Dummy,0.2204,0.20348,0.23873,True,0.19981,0.24286,1000
+Random Forest − Dummy,0.24003,0.22348,0.25795,True,0.22044,0.26281,1000
+XGBoost − Dummy,0.22993,0.21399,0.24843,True,0.20894,0.25276,1000

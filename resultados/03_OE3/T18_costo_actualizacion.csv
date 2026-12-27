@@ -1,0 +1,4 @@
+﻿modelo,ajuste (s),predicción 2025 (s),tamaño (MB)
+Regresión Logística,0.485,0.068,0.006
+Random Forest,17.124,0.292,20.613
+XGBoost,0.781,0.075,0.358
